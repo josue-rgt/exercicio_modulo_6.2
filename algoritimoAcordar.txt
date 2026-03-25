@@ -1,0 +1,23 @@
+Algoritimo "Rotina de acordar/estudar"
+
+Toca o alarme, então:
+    • Abrir os olhos
+    • Pegar despertador
+    • Desligar despertador
+    • Colocar despertador de volta ao seu lugar de origem
+    • Levantar
+    • Calçar o chinelo
+    • Ir até o banheiro
+    • Lavar o rosto
+    • Escovar os dentes
+    • Ir até a cozinha
+    • Preparar o café da manhã
+    • Tomar café da manhã
+    • Ir até o banheiro
+    • Escovar os dentes
+    • Ir até a sala de estar
+    • Pegar o Notebook na estante
+    • Colocar o Notebook na mesa da sala de estar
+    • Sentar na cadeira
+    • Ligar o Notebook
+    • Começar os estudos 
